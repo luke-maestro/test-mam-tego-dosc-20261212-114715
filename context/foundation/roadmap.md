@@ -18,7 +18,7 @@ top_blocker: none
 | ID   | Change ID    | Outcome (user can …) | Prerequisites | PRD refs | Status |
 | ---- | ------------ | -------------------- | ------------- | -------- | ------ |
 | S-01 | lista-treningow | Ania widzi listę swoich treningów | — | US-01 | done |
-| S-02 | wpis-treningu | Ania widzi pod listą sumę minut wszystkich treningów | — | US-01 | ready |
+| S-02 | wpis-treningu | Ania widzi pod listą sumę minut wszystkich treningów | — | US-01 | done |
 
 ## Baseline
 
@@ -50,7 +50,7 @@ top_blocker: none
 - **Blockers:** —
 - **Unknowns:** —
 - **Risk:** suma liczona z listy treningów w kodzie, bez zapisu i bez bazy; kawałek sprawdza też na prawdziwym Workerze nagłówek czasu procesora z commitu bb2b102 i w razie błędu poprawia go osobnym commitem (za zgodą człowieka także jedną zmianą wrangler.toml)
-- **Status:** ready
+- **Status:** done
 - **Potrzebuje:** nic
 
 ## Done
