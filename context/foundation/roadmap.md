@@ -3,7 +3,7 @@ project: "Dziennik treningów"
 version: 1
 status: draft
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-12
 prd_version: 1
 main_goal: low-complexity
 top_blocker: none
@@ -52,3 +52,7 @@ top_blocker: none
 - **Risk:** suma liczona z listy treningów w kodzie, bez zapisu i bez bazy; kawałek sprawdza też na prawdziwym Workerze nagłówek czasu procesora z commitu bb2b102 i w razie błędu poprawia go osobnym commitem (za zgodą człowieka także jedną zmianą wrangler.toml)
 - **Status:** ready
 - **Potrzebuje:** nic
+
+## Done
+
+- **S-02: Ania widzi pod listą sumę minut wszystkich treningów** — Archived 2026-12-12 → `context/archive/2026-12-12-wpis-treningu/`. Lesson: —.

@@ -1,10 +1,10 @@
 ---
 change_id: wpis-treningu
 title: Suma minut pod listą treningów
-status: impl_reviewed
+status: archived
 created: 2026-12-12
 updated: 2026-12-12
-archived_at: null
+archived_at: 2026-12-12T11:58:20Z
 ---
 
 ## Notes
