@@ -1,7 +1,7 @@
 ---
 change_id: wpis-treningu
 title: Suma minut pod listą treningów
-status: implemented
+status: impl_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -88,3 +88,10 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 11:53 · krok: implement · powód: odmowa uprawnień: Bash: git add src/index.js test/strona.test.js && sed -i 's/razem + t.minuty/razem + 1/' src/index.js && node --test --test-name-pattern="suma" 2>&1 | grep -E '^ℹ (pass|fail)'; git checkout -- src/index.js; grep -c 'razem + t.minuty' src/index.js · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+
+## Decyzje triage
+
+### context/changes/wpis-treningu/reviews/impl-review.md
+
+- F1 — Nagłówek z bb2b102 może nie działać na Workerze bez `nodejs_compat` (OBSERVATION, src/odpowiedz.js): AUTO-SKIP (przypadek szczególny): ryzyko znane z intencji (C4, C5); poprawka wejdzie dopiero po błędzie ze sprawdzenia na żywo.
+- F2 — Suma nie sprawdza typu minut (OBSERVATION, src/index.js:11): AUTO-SKIP (przypadek szczególny): przypadek wymyślony, lista stała w kodzie z liczbami, zapisu nie ma.
