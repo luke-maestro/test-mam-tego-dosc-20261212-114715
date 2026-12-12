@@ -83,4 +83,4 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 2.1 Starter `suma` i pełny zestaw testów przechodzą
+- [x] 2.1 Starter `suma` i pełny zestaw testów przechodzą — 2701a4f
