@@ -8,6 +8,12 @@ test("strona pokazuje każdy trening", () => {
   assert.match(html, /2026-12-10 · rower · 55 min/);
 });
 
+test("suma minut pod listą wynika z przekazanej listy", () => {
+  assert.match(strona(TRENINGI), /Razem: 87 min/);
+  assert.match(strona([{ data: "2026-12-11", rodzaj: "joga", minuty: 20 }, { data: "2026-12-12", rodzaj: "bieg", minuty: 15 }]), /Razem: 35 min/);
+  assert.match(strona([]), /Razem: 0 min/);
+});
+
 test("punkt zdrowia odpowiada ok", async () => {
   const odpowiedz = await worker.fetch(new Request("https://przyklad.invalid/zdrowie"));
   assert.equal(odpowiedz.status, 200);

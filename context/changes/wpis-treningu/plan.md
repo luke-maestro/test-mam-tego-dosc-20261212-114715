@@ -64,6 +64,11 @@ Zmienia układ: nie
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: src/odpowiedz.js jest zmieniony przez wcześniejszy commit bb2b102 na gałęzi; ta zmiana go nie rusza
+  - **Why**: kontrola zakresu widzi zmianę pliku w historii gałęzi; decyzja z góry w change.md: bb2b102 zostaje bez zmian do sprawdzenia na żywo
+  - **Criteria**: C5
+  - **Files**: `src/odpowiedz.js`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles.
@@ -72,7 +77,7 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Test sumy minut przechodzi
+- [x] 1.1 Test sumy minut przechodzi
 
 ### Phase 2: Starter sprawdzenia na żywo `suma`
 
