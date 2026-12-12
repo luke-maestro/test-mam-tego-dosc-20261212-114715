@@ -88,6 +88,7 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 11:53 · krok: implement · powód: odmowa uprawnień: Bash: git add src/index.js test/strona.test.js && sed -i 's/razem + t.minuty/razem + 1/' src/index.js && node --test --test-name-pattern="suma" 2>&1 | grep -E '^ℹ (pass|fail)'; git checkout -- src/index.js; grep -c 'razem + t.minuty' src/index.js · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+- czas: 2026-12-12 11:55 · krok: przygotowanie-wdrozenia · powód: sprawdzenie na żywo nie przeszło (commit fbc8311): krok 1 (sprawdzenie suma): pole wynik to 'nie przeszło', a nie 'przeszło'; powód: strona odpowiada HTTP 500 bez listy albo sumy Razem: 87 min; wyjście polecenia w logu .autopilot-local/wpis-treningu/20261212-115509-przygotowanie-wdrozenia.log. Popr… · zrobiono: — · skutek: —
 
 ## Decyzje triage
 
