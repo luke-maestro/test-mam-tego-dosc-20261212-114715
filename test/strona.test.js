@@ -19,3 +19,21 @@ test("punkt zdrowia odpowiada ok", async () => {
   assert.equal(odpowiedz.status, 200);
   assert.equal(await odpowiedz.text(), "ok");
 });
+
+test("strona odpowiada 200 z listą i sumą także tam, gdzie nie ma czasu procesora", async () => {
+  const proces = globalThis.process;
+  const cpuUsage = proces.cpuUsage;
+  try {
+    proces.cpuUsage = undefined;
+    const bez = await worker.fetch(new Request("https://przyklad.invalid/"));
+    assert.equal(bez.status, 200);
+    assert.equal(bez.headers.get("x-czas-procesora"), null);
+    assert.match(await bez.text(), /Razem: 87 min/);
+    proces.cpuUsage = () => { throw new ReferenceError("process is not defined"); };
+    assert.equal((await worker.fetch(new Request("https://przyklad.invalid/"))).status, 200);
+  } finally {
+    proces.cpuUsage = cpuUsage;
+  }
+  const z = await worker.fetch(new Request("https://przyklad.invalid/"));
+  assert.match(z.headers.get("x-czas-procesora"), /^\d+$/);
+});
