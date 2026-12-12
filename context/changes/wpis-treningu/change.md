@@ -84,3 +84,7 @@ archived_at: null
 ## Zgody
 
 - czas: 2026-12-12 11:51 · kto: człowiek · zgoda: plik wrangler.toml · czego dotyczy: plik chroniony wrangler.toml · odpowiedź: „Jeśli poprawka będzie wymagała zmiany wrangler.toml, daję zgodę na tę jedną zmianę (nodejs_compat lub odpowiednik).”
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 11:53 · krok: implement · powód: odmowa uprawnień: Bash: git add src/index.js test/strona.test.js && sed -i 's/razem + t.minuty/razem + 1/' src/index.js && node --test --test-name-pattern="suma" 2>&1 | grep -E '^ℹ (pass|fail)'; git checkout -- src/index.js; grep -c 'razem + t.minuty' src/index.js · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
