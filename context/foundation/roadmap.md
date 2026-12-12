@@ -49,6 +49,6 @@ top_blocker: none
 - **Parallel with:** —
 - **Blockers:** —
 - **Unknowns:** —
-- **Risk:** suma liczona z listy treningów w kodzie, bez zapisu i bez bazy
+- **Risk:** suma liczona z listy treningów w kodzie, bez zapisu i bez bazy; kawałek sprawdza też na prawdziwym Workerze nagłówek czasu procesora z commitu bb2b102 i w razie błędu poprawia go osobnym commitem (za zgodą człowieka także jedną zmianą wrangler.toml)
 - **Status:** ready
 - **Potrzebuje:** nic
