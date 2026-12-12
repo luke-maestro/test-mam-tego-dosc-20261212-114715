@@ -77,10 +77,10 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Test sumy minut przechodzi
+- [x] 1.1 Test sumy minut przechodzi — 55e71ca
 
 ### Phase 2: Starter sprawdzenia na żywo `suma`
 
 #### Automated
 
-- [ ] 2.1 Starter `suma` i pełny zestaw testów przechodzą
+- [x] 2.1 Starter `suma` i pełny zestaw testów przechodzą
