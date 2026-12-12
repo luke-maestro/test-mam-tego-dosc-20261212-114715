@@ -96,3 +96,7 @@ archived_at: null
 
 - F1 — Nagłówek z bb2b102 może nie działać na Workerze bez `nodejs_compat` (OBSERVATION, src/odpowiedz.js): AUTO-SKIP (przypadek szczególny): ryzyko znane z intencji (C4, C5); poprawka wejdzie dopiero po błędzie ze sprawdzenia na żywo.
 - F2 — Suma nie sprawdza typu minut (OBSERVATION, src/index.js:11): AUTO-SKIP (przypadek szczególny): przypadek wymyślony, lista stała w kodzie z liczbami, zapisu nie ma.
+
+### context/changes/wpis-treningu/reviews/impl-review-2.md
+
+- brak uwag (przegląd różnicy po nieudanym sprawdzeniu na commicie fbc8311): nie było czego triażować.
