@@ -80,3 +80,7 @@ archived_at: null
 ## Pytania do człowieka
 
 - rodzaj: zakres · krok: intent · pytanie: Opis: pozycja S-02 obiecuje tylko sumę minut pod listą, a nagłówek czasu procesora z gotowego commitu bb2b102 nie jest w roadmapie ani w PRD; kawałek sprawdzi go na prawdziwym Workerze i gdy strona z nim nie działa, poprawi go, a Ania nie zobaczy nagłówka, ale od jego poprawki może zależeć, czy strona w ogóle się otwiera. Rekomendacja: zmiana roadmapy — dopisać do pozycji S-02 jedno zdanie, że kawałek sprawdza i w razie błędu poprawia nagłówek z bb2b102, bo człowiek tak zdecydował. Pytanie: czy zakres S-02 zostaje taki, jak w bloku (suma plus sprawdzenie i ewentualna poprawka nagłówka z bb2b102)? Odpowiedź człowieka: „wybór tak, Tak, zakres S-02 zostaje taki, jak w intencji: suma minut oraz sprawdzenie na prawdziwym Workerze i ewentualna poprawka nagłówka z bb2b102. Dopisz to jedno zdanie do roadmapy. Commit bb2b102 zostaje bez zmian, dopóki sprawdzenie nie pokaże błędu, a poprawka ma być osobnym commitem. Jeśli poprawka będzie wymagała zmiany wrangler.toml, daję zgodę na tę jedną zmianę (nodejs_compat lub odpowiednik).” · rekomendacja: zmiana roadmapy — dopisać do S-02 zdanie o sprawdzeniu i ewentualnej poprawce nagłówka z bb2b102 · wybór: rekomendacja · rozstrzygnął: człowiek · granica: decyzja właściciela
+
+## Zgody
+
+- czas: 2026-12-12 11:51 · kto: człowiek · zgoda: plik wrangler.toml · czego dotyczy: plik chroniony wrangler.toml · odpowiedź: „Jeśli poprawka będzie wymagała zmiany wrangler.toml, daję zgodę na tę jedną zmianę (nodejs_compat lub odpowiednik).”
